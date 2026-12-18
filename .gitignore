@@ -1,0 +1,42 @@
+# Credenciales
+wp-config.php
+.env
+.env.*
+.htaccess
+
+# Archivos multimedia
+wp-content/uploads/
+
+# Cache y archivos temporales
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+
+# Copias de seguridad
+wp-content/updraft/
+wp-content/ai1wm-backups/
+wp-content/backups/
+
+# Base de datos
+*.sql
+*.sql.gz
+
+# Archivos comprimidos
+*.zip
+*.tar.gz
+*.wpress
+
+# Registros
+*.log
+error_log
+
+# Dependencias
+node_modules/
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,947 @@
+/**
+ * RUANA — Checkout
+ * ---------------------------------------------------------
+ * Capa visual para CartFlows + WooCommerce.
+ *
+ * PRINCIPIOS:
+ * - WooCommerce controla lógica y cálculos.
+ * - CartFlows controla estructura y campos.
+ * - Culqi controla el método de pago.
+ * - RUANA controla únicamente presentación.
+ *
+ * No se ocultan labels globalmente.
+ * No se alteran validaciones.
+ * No se recrean campos.
+ * No se modifican métodos de envío.
+ */
+
+
+/* =========================================================
+   01. VARIABLES
+   ========================================================= */
+
+body .woocommerce-checkout {
+	--ruana-text: #111111;
+	--ruana-text-soft: #555555;
+	--ruana-muted: #858585;
+
+	--ruana-border: #dedede;
+	--ruana-border-soft: #ece8e2;
+
+	--ruana-white: #ffffff;
+	--ruana-soft: #faf9f7;
+
+	--ruana-danger: #b42318;
+}
+
+
+/* =========================================================
+   02. LAYOUT GENERAL
+   Solo modificamos los dos grandes bloques de CartFlows.
+   ========================================================= */
+
+body .woocommerce-checkout .wcf-instant-checkout-wrapper {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 390px;
+	align-items: start;
+
+	width: 100%;
+	max-width: 1220px;
+
+	margin: 0 auto;
+
+	background: var(--ruana-white);
+}
+
+
+/* CartFlows usa este wrapper solo para el formulario izquierdo. */
+body .woocommerce-checkout .wcf-customer-info-main-wrapper {
+	width: 100%;
+	min-width: 0;
+}
+
+
+/* Columna izquierda */
+
+body .woocommerce-checkout .wcf-ic-layout-left-column {
+	width: 100%;
+	min-width: 0;
+
+	padding: 46px 54px 58px;
+
+	background: var(--ruana-white);
+
+	border-right: 1px solid var(--ruana-border-soft);
+
+	box-sizing: border-box;
+}
+
+
+/* Columna derecha */
+
+body .woocommerce-checkout .wcf-ic-layout-right-column {
+	width: 100%;
+	min-width: 0;
+
+	padding: 46px 36px;
+
+	background: var(--ruana-soft);
+
+	box-sizing: border-box;
+}
+
+
+/* =========================================================
+   03. TIPOGRAFÍA / TÍTULOS
+   ========================================================= */
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column h3,
+body .woocommerce-checkout
+#order_review_heading {
+
+	font-family: "Cormorant Garamond", Georgia, serif;
+	font-weight: 400;
+
+	color: var(--ruana-text);
+}
+
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column h3 {
+
+	margin: 0 0 20px;
+
+	font-size: 24px;
+	line-height: 1.2;
+}
+
+
+body .woocommerce-checkout
+#order_review_heading {
+
+	margin: 0 0 22px;
+
+	font-size: 27px;
+	line-height: 1.2;
+}
+
+
+/* =========================================================
+   04. SECCIONES
+   ========================================================= */
+
+body .woocommerce-checkout
+.woocommerce-billing-fields-custom,
+
+body .woocommerce-checkout
+.woocommerce-billing-fields,
+
+body .woocommerce-checkout
+.woocommerce-additional-fields {
+
+	margin-bottom: 34px;
+}
+
+
+body .woocommerce-checkout
+.wcf-customer-shipping {
+
+	margin-top: 34px;
+	margin-bottom: 38px;
+}
+
+
+body .woocommerce-checkout
+.wcf-payment-option-heading {
+
+	margin-bottom: 16px;
+}
+
+
+/* =========================================================
+   05. CAMPOS
+   IMPORTANTE:
+   CartFlows conserva sus columnas y labels.
+   ========================================================= */
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column input.input-text,
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column textarea.input-text {
+
+	width: 100%;
+
+	border: 1px solid var(--ruana-border);
+	border-radius: 0;
+
+	background: var(--ruana-white);
+	color: var(--ruana-text);
+
+	font-family: inherit;
+	font-size: 13px;
+
+	box-shadow: none;
+
+	transition:
+		border-color .18s ease,
+		box-shadow .18s ease;
+}
+
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column input.input-text {
+
+	min-height: 52px;
+
+	padding: 13px 15px;
+}
+
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column textarea.input-text {
+
+	min-height: 96px;
+
+	padding: 13px 15px;
+
+	line-height: 1.6;
+
+	resize: vertical;
+}
+
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column input.input-text:hover,
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column textarea.input-text:hover {
+
+	border-color: #c3c3c3;
+}
+
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column input.input-text:focus,
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column textarea.input-text:focus {
+
+	border-color: var(--ruana-text);
+
+	box-shadow: 0 0 0 1px var(--ruana-text);
+
+	outline: none;
+}
+
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column input::placeholder,
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column textarea::placeholder {
+
+	color: #9d9d9d;
+	opacity: 1;
+}
+
+
+/* =========================================================
+   06. LABELS
+   NO LOS OCULTAMOS.
+   CartFlows conserva floating labels donde corresponda.
+   ========================================================= */
+
+body .woocommerce-checkout
+.wcf-ic-layout-left-column label {
+
+	color: #686868;
+}
+
+
+/*
+ * Referencia de entrega.
+ *
+ * Este pequeño ajuste existe únicamente porque CartFlows
+ * no aplica exactamente el mismo floating label que al
+ * campo Estado/Departamento.
+ */
+
+body .woocommerce-checkout
+#billing_address_2_field {
+
+	position: relative;
+}
+
+
+
+
+/* =========================================================
+   07. SELECT2
+   Intervención mínima.
+   No reconstruimos Select2.
+   ========================================================= */
+
+body .woocommerce-checkout
+.select2-container--default
+.select2-selection--single {
+
+	border-color: var(--ruana-border);
+	border-radius: 0;
+
+	background: var(--ruana-white);
+
+	box-shadow: none;
+}
+
+
+body .woocommerce-checkout
+.select2-container--default
+.select2-selection--single:focus {
+
+	border-color: var(--ruana-text);
+
+	outline: none;
+}
+
+
+/* =========================================================
+   08. ERRORES
+   ========================================================= */
+
+body .woocommerce-checkout
+.woocommerce-invalid input.input-text,
+
+body .woocommerce-checkout
+.woocommerce-invalid .select2-selection {
+
+	border-color: var(--ruana-danger);
+}
+
+
+/* =========================================================
+   09. ENVÍOS
+   ========================================================= */
+
+body .woocommerce-checkout
+.wcf-shipping-method-options
+ul#shipping_method {
+
+	display: flex;
+	flex-direction: column;
+
+	gap: 8px;
+
+	margin: 0;
+	padding: 0;
+
+	list-style: none;
+}
+
+
+body .woocommerce-checkout
+.wcf-shipping-method-options
+ul#shipping_method li {
+
+	display: flex;
+	align-items: center;
+
+	min-height: 56px;
+
+	margin: 0;
+	padding: 0 16px;
+
+	border: 1px solid var(--ruana-border);
+
+	background: var(--ruana-white);
+
+	box-sizing: border-box;
+
+	transition:
+		border-color .18s ease,
+		background-color .18s ease;
+}
+
+
+body .woocommerce-checkout
+.wcf-shipping-method-options
+ul#shipping_method li:hover {
+
+	border-color: #bdbdbd;
+}
+
+
+/*
+ * :has() solo afecta apariencia.
+ * La selección real continúa siendo WooCommerce.
+ */
+
+body .woocommerce-checkout
+.wcf-shipping-method-options
+ul#shipping_method li:has(.shipping_method:checked) {
+
+	border-color: var(--ruana-text);
+
+	background: #fafafa;
+}
+
+
+body .woocommerce-checkout
+.wcf-shipping-method-options
+.shipping_method {
+
+	flex: 0 0 auto;
+
+	width: 16px;
+	height: 16px;
+
+	margin: 0 12px 0 0;
+
+	accent-color: var(--ruana-text);
+}
+
+
+body .woocommerce-checkout
+.wcf-shipping-method-options label {
+
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+
+	gap: 14px;
+
+	width: 100%;
+	margin: 0;
+
+	font-size: 13px;
+	line-height: 1.45;
+
+	color: var(--ruana-text-soft);
+
+	cursor: pointer;
+}
+
+
+body .woocommerce-checkout
+.wcf-shipping-method-options
+.woocommerce-Price-amount {
+
+	margin-left: auto;
+
+	white-space: nowrap;
+
+	color: var(--ruana-text);
+}
+
+
+/* =========================================================
+   10. CULQI
+   Respetamos completamente el markup del plugin.
+   ========================================================= */
+
+body .woocommerce-checkout #payment {
+
+	margin: 0;
+	padding: 0;
+
+	border: 0;
+
+	background: transparent;
+
+	box-shadow: none;
+}
+
+
+body .woocommerce-checkout
+#payment ul.payment_methods {
+
+	margin: 0;
+	padding: 0;
+
+	border: 0;
+
+	background: transparent;
+}
+
+
+body .woocommerce-checkout
+#payment li.payment_method_fullculqi {
+
+	margin: 0;
+	padding: 0;
+
+	border: 1px solid var(--ruana-text);
+
+	background: var(--ruana-white);
+}
+
+
+body .woocommerce-checkout
+label[for="payment_method_fullculqi"] {
+
+	box-sizing: border-box;
+
+	width: 100%;
+
+	margin: 0;
+	padding: 11px 14px;
+
+	border-bottom: 1px solid var(--ruana-border);
+}
+
+
+body .woocommerce-checkout
+.payment_box.payment_method_fullculqi {
+
+	margin: 0;
+	padding: 15px 16px;
+
+	background: #fafafa;
+
+	color: var(--ruana-text-soft);
+}
+
+
+body .woocommerce-checkout
+.payment_box.payment_method_fullculqi::before {
+
+	display: none;
+}
+
+
+body .woocommerce-checkout
+.payment_box.payment_method_fullculqi p {
+
+	margin: 0;
+
+	font-size: 12px;
+	line-height: 1.6;
+}
+
+
+/* =========================================================
+   11. PRIVACIDAD Y TÉRMINOS
+   ========================================================= */
+
+body .woocommerce-checkout
+.woocommerce-privacy-policy-text {
+
+	margin-top: 22px;
+}
+
+
+body .woocommerce-checkout
+.woocommerce-privacy-policy-text p {
+
+	margin: 0 0 18px;
+
+	font-size: 11px;
+	line-height: 1.7;
+
+	color: #777777;
+}
+
+
+body .woocommerce-checkout
+.woocommerce-privacy-policy-text a,
+
+body .woocommerce-checkout
+.woocommerce-terms-and-conditions-checkbox-text a {
+
+	color: var(--ruana-text);
+
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+
+body .woocommerce-checkout
+.woocommerce-form__label-for-checkbox {
+
+	display: flex;
+
+	align-items: flex-start;
+
+	gap: 10px;
+}
+
+
+body .woocommerce-checkout
+#terms {
+
+	flex: 0 0 auto;
+
+	width: 16px;
+	height: 16px;
+
+	margin: 2px 0 0;
+
+	accent-color: var(--ruana-text);
+}
+
+
+/* =========================================================
+   12. BOTÓN FINAL
+   ========================================================= */
+
+body .woocommerce-checkout #place_order {
+
+	width: 100%;
+	min-height: 54px;
+
+	margin-top: 22px;
+	padding: 14px 24px;
+
+	border: 1px solid var(--ruana-text);
+	border-radius: 0;
+
+	background: var(--ruana-text);
+	color: var(--ruana-white);
+
+	font-family: inherit;
+
+	font-size: 13px;
+	font-weight: 600;
+
+	box-shadow: none;
+
+	cursor: pointer;
+
+	transition:
+		background-color .18s ease,
+		color .18s ease;
+}
+
+
+body .woocommerce-checkout #place_order:hover {
+
+	background: var(--ruana-white);
+	color: var(--ruana-text);
+}
+
+
+body .woocommerce-checkout #place_order:focus-visible {
+
+	outline: 2px solid var(--ruana-text);
+	outline-offset: 3px;
+}
+
+
+/* =========================================================
+   13. RESUMEN DERECHO
+   ========================================================= */
+
+body .woocommerce-checkout
+.wcf-order-wrap {
+
+	position: sticky;
+	top: 28px;
+
+	width: 100%;
+
+	margin: 0;
+	padding: 24px 22px;
+
+	border: 1px solid var(--ruana-border-soft);
+
+	background: var(--ruana-white);
+
+	box-sizing: border-box;
+
+	box-shadow: none;
+}
+
+
+/* Tabla */
+
+body .woocommerce-checkout
+#order_review table {
+
+	width: 100%;
+
+	margin: 0;
+
+	border: 0;
+	border-collapse: collapse;
+
+	background: transparent;
+}
+
+
+body .woocommerce-checkout
+#order_review table th,
+
+body .woocommerce-checkout
+#order_review table td {
+
+	border: 0;
+
+	background: transparent;
+}
+
+
+/* =========================================================
+   14. PRODUCTO DEL RESUMEN
+   ========================================================= */
+
+body .woocommerce-checkout
+#order_review tbody .cart_item {
+
+	border-bottom: 1px solid var(--ruana-border-soft);
+}
+
+
+body .woocommerce-checkout
+#order_review tbody .cart_item td {
+
+	padding: 0 0 18px;
+}
+
+
+body .woocommerce-checkout
+.wcf-product-image {
+
+	display: flex;
+
+	align-items: center;
+
+	gap: 12px;
+}
+
+
+body .woocommerce-checkout
+.wcf-product-thumbnail {
+
+	position: relative;
+
+	flex: 0 0 52px;
+
+	width: 52px;
+	height: 66px;
+
+	background: #f1efeb;
+}
+
+
+body .woocommerce-checkout
+.wcf-product-thumbnail img {
+
+	display: block;
+
+	width: 52px;
+	height: 66px;
+
+	object-fit: cover;
+	object-position: top center;
+}
+
+
+body .woocommerce-checkout
+.instant-checkout-batch {
+
+	position: absolute;
+
+	top: -7px;
+	right: -7px;
+
+	display: flex;
+
+	align-items: center;
+	justify-content: center;
+
+	width: 19px;
+	height: 19px;
+
+	border-radius: 50%;
+
+	background: var(--ruana-text);
+	color: var(--ruana-white);
+
+	font-size: 9px;
+	line-height: 1;
+}
+
+
+body .woocommerce-checkout
+.wcf-product-name {
+
+	font-size: 12px;
+	line-height: 1.45;
+
+	color: var(--ruana-text);
+}
+
+
+body .woocommerce-checkout
+#order_review .product-total {
+
+	padding-left: 10px;
+
+	text-align: right;
+
+	white-space: nowrap;
+}
+
+
+/* =========================================================
+   15. SUBTOTAL / ENVÍO / TOTAL
+   ========================================================= */
+
+body .woocommerce-checkout
+#order_review tfoot th,
+
+body .woocommerce-checkout
+#order_review tfoot td {
+
+	padding: 10px 0;
+
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+
+body .woocommerce-checkout
+#order_review tfoot th {
+
+	text-align: left;
+
+	font-weight: 400;
+
+	color: #777777;
+}
+
+
+body .woocommerce-checkout
+#order_review tfoot td {
+
+	text-align: right;
+
+	color: var(--ruana-text);
+}
+
+
+body .woocommerce-checkout
+#order_review .cart-shipping td {
+
+	font-size: 11px;
+	line-height: 1.45;
+}
+
+
+body .woocommerce-checkout
+#order_review .order-total {
+
+	border-top: 1px solid #dcd7cf;
+}
+
+
+body .woocommerce-checkout
+#order_review .order-total th,
+
+body .woocommerce-checkout
+#order_review .order-total td {
+
+	padding-top: 18px;
+
+	color: var(--ruana-text);
+}
+
+
+body .woocommerce-checkout
+#order_review .order-total th {
+
+	font-size: 14px;
+	font-weight: 600;
+}
+
+
+body .woocommerce-checkout
+#order_review .order-total td {
+
+	font-size: 22px;
+	font-weight: 500;
+
+	white-space: nowrap;
+}
+
+
+/* =========================================================
+   16. TABLET
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+	body .woocommerce-checkout
+	.wcf-instant-checkout-wrapper {
+
+		grid-template-columns: minmax(0, 1fr) 340px;
+	}
+
+
+	body .woocommerce-checkout
+	.wcf-ic-layout-left-column {
+
+		padding: 38px 34px 48px;
+	}
+
+
+	body .woocommerce-checkout
+	.wcf-ic-layout-right-column {
+
+		padding: 38px 26px;
+	}
+}
+
+
+/* =========================================================
+   17. MÓVIL
+   ========================================================= */
+
+@media (max-width: 767px) {
+
+	body .woocommerce-checkout
+	.wcf-instant-checkout-wrapper {
+
+		display: block;
+	}
+
+
+	body .woocommerce-checkout
+	.wcf-ic-layout-left-column {
+
+		padding: 28px 20px 38px;
+
+		border-right: 0;
+	}
+
+
+	body .woocommerce-checkout
+	.wcf-ic-layout-right-column {
+
+		padding: 28px 20px;
+
+		border-top: 1px solid var(--ruana-border-soft);
+	}
+
+
+	body .woocommerce-checkout
+	.wcf-order-wrap {
+
+		position: static;
+	}
+
+
+	body .woocommerce-checkout
+	.wcf-ic-layout-left-column h3 {
+
+		font-size: 22px;
+	}
+
+
+	body .woocommerce-checkout
+	#order_review_heading {
+
+		font-size: 24px;
+	}
+}

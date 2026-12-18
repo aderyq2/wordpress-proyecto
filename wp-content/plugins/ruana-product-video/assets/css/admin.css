@@ -1,0 +1,26 @@
+.ruana-product-video-preview {
+	display: inline-flex;
+	width: 160px;
+	min-height: 90px;
+	margin-right: 8px;
+	vertical-align: middle;
+	background: #f0f0f1;
+	align-items: center;
+	justify-content: center;
+}
+
+.ruana-product-video-preview:empty {
+	display: none;
+}
+
+.ruana-product-video-preview img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+.ruana-product-video-status {
+	display: block;
+	margin-left: 150px;
+	color: #b32d2e;
+}

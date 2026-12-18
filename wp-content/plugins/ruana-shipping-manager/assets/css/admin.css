@@ -1,0 +1,84 @@
+.ruana-sm-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.ruana-sm-modal[hidden] {
+	display: none;
+}
+
+.ruana-sm-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 100100;
+	display: flex;
+	padding: 32px;
+	align-items: center;
+	justify-content: center;
+	background: rgba(0, 0, 0, .48);
+}
+
+.ruana-sm-dialog {
+	width: min(1180px, 96vw);
+	max-height: 90vh;
+	padding: 22px;
+	overflow: auto;
+	border-radius: 6px;
+	background: #fff;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, .22);
+}
+
+.ruana-sm-dialog h2 {
+	margin-top: 0;
+}
+
+.ruana-sm-errors {
+	margin: 12px 0;
+	color: #b32d2e;
+}
+
+.ruana-sm-errors ul {
+	margin-left: 20px;
+	list-style: disc;
+}
+
+.ruana-sm-preview-wrap {
+	max-height: 52vh;
+	overflow: auto;
+	border: 1px solid #dcdcde;
+}
+
+.ruana-sm-preview-wrap table {
+	min-width: 1100px;
+	border: 0;
+}
+
+.ruana-sm-preview-wrap thead th {
+	position: sticky;
+	top: 0;
+	z-index: 1;
+	background: #f6f7f7;
+}
+
+.ruana-sm-actions {
+	margin-bottom: 0;
+	text-align: right;
+}
+
+body.ruana-sm-open {
+	overflow: hidden;
+}
+
+@media (max-width: 782px) {
+	.ruana-sm-modal {
+		padding: 10px;
+	}
+
+	.ruana-sm-dialog {
+		width: 100%;
+		max-height: 94vh;
+		padding: 16px;
+	}
+}

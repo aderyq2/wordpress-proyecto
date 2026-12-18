@@ -1,0 +1,493 @@
+body.ruana-single-product,
+body.ruana-single-product * { box-sizing: border-box; }
+
+body.ruana-single-product {
+	--ruana-ink: #111;
+	--ruana-muted: #999;
+	--ruana-line: #eceae6;
+	--ruana-surface: #f3efe9;
+}
+
+.ruana-single-product .site-content .ast-container,
+.ruana-single-product .site-main,
+.ruana-single-product div.product {
+	width: 100%;
+	max-width: none;
+	min-width: 0;
+}
+
+.ruana-single-product .site-content .ast-container { padding: 0; }
+.ruana-single-product .site-main { margin: 0; }
+
+.ruana-single-product div.product {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(420px, 1fr);
+	align-items: start;
+	margin: 0 !important;
+	border-top: 1px solid var(--ruana-line);
+}
+
+.ruana-single-product div.product > .woocommerce-product-gallery,
+.ruana-single-product div.product > .summary {
+	float: none !important;
+	width: 100% !important;
+	min-width: 0;
+	margin: 0 !important;
+}
+
+.ruana-single-product div.product > .woocommerce-product-gallery {
+	display: grid;
+	grid-template-columns: 58px minmax(0, 1fr);
+	grid-template-rows: auto;
+	gap: 10px;
+	padding: 20px 20px 70px 28px;
+	position: sticky;
+	top: 0;
+	overflow: hidden;
+}
+
+.ruana-single-product .woocommerce-product-gallery .flex-viewport,
+.ruana-single-product .woocommerce-product-gallery__wrapper {
+	grid-column: 2;
+	grid-row: 1;
+	min-width: 0;
+	margin: 0 !important;
+	background: var(--ruana-surface);
+}
+
+.ruana-single-product .woocommerce-product-gallery__image a,
+.ruana-single-product .woocommerce-product-gallery__image img {
+	display: block;
+	width: 100% !important;
+	height: clamp(520px, 62vw, 760px) !important;
+	object-fit: cover;
+	object-position: top center;
+}
+
+.ruana-single-product .woocommerce-product-gallery .flex-control-thumbs {
+	display: flex !important;
+	grid-column: 1;
+	grid-row: 1;
+	flex-direction: column;
+	gap: 8px;
+	width: 58px !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	list-style: none;
+}
+
+.ruana-single-product .woocommerce-product-gallery .flex-control-thumbs li {
+	float: none !important;
+	width: 58px !important;
+	height: 72px;
+	margin: 0 !important;
+	border: 1px solid transparent;
+	overflow: hidden;
+}
+
+.ruana-single-product .woocommerce-product-gallery .flex-control-thumbs li:has(img.flex-active) { border-color: var(--ruana-ink); }
+.ruana-single-product .woocommerce-product-gallery .flex-control-thumbs img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.ruana-single-product .woocommerce-product-gallery__trigger { top: 32px !important; right: 32px !important; }
+
+.ruana-single-gallery-nav {
+	display: flex;
+	grid-column: 2;
+	grid-row: 1;
+	align-self: center;
+	justify-content: space-between;
+	z-index: 5;
+	width: 100%;
+	padding: 0 10px;
+	pointer-events: none;
+}
+
+.ruana-single-gallery-nav button {
+	display: grid;
+	width: 36px;
+	height: 36px;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+	background: rgba(255,255,255,.92);
+	color: var(--ruana-ink);
+	box-shadow: none;
+	place-items: center;
+	pointer-events: auto;
+}
+
+.ruana-single-product div.product > .summary {
+	display: flex;
+	flex-direction: column;
+	padding: 32px 28px 28px 24px;
+	border-left: 1px solid var(--ruana-line);
+}
+
+.ruana-single-product .summary .woocommerce-breadcrumb { order: 0; }
+.ruana-single-product .summary .single-product-category { order: 1; }
+.ruana-single-product .summary .product_title { order: 2; }
+.ruana-single-product .summary .price { order: 3; }
+.ruana-single-product .summary form.cart { order: 4; }
+.ruana-single-product .summary .ruana-product-details { order: 5; }
+.ruana-single-product .summary .ruana-product-trust { order: 6; }
+.ruana-single-product .summary .ast-single-product-payments { order: 7; }
+.ruana-single-product .summary .product_meta { order: 8; }
+
+.ruana-single-product .summary .product_title {
+	max-width: 620px;
+	margin: 8px 0 10px;
+	font-family: "Cormorant Garamond", Georgia, serif;
+	font-size: 24px;
+	font-weight: 400;
+	line-height: 1.02;
+	letter-spacing: .02em;
+}
+
+.ruana-single-product .summary .price { margin: 16px 0 20px !important; color: var(--ruana-ink) !important; }
+.ruana-single-product .summary .price ins { text-decoration: none; }
+.ruana-single-product .summary .price ins .amount,
+.ruana-single-product .summary .price > .amount {
+	font-family: "Cormorant Garamond", Georgia, serif;
+	font-size: clamp(30px, 2.5vw, 40px);
+	font-weight: 400;
+}
+.ruana-single-product .summary .price del { margin-right: 8px; color: #aaa; font-size: 17px; font-weight: 300; opacity: 1; } .ruana-single-product .summary .price ins,.ruana-single-product .summary .price ins .amount{color:#111!important;font-weight:500}
+
+.ruana-single-product .summary form.cart { margin: 0 0 8px !important; padding: 20px 0 10px; border-top: 1px solid var(--ruana-line); }
+.ruana-single-product .summary form.cart .variations { margin-bottom: 16px; }
+.ruana-single-product .summary form.cart .variations th,
+.ruana-single-product .summary form.cart .variations td { display: block; padding: 0 0 10px; text-align: left; }
+.ruana-single-product .summary form.cart .variations label,
+.ruana-single-product .summary .reset_variations {
+	font-size: 10px;
+	font-weight: 500;
+	letter-spacing: .17em;
+	text-transform: uppercase;
+}
+
+.ruana-single-product .summary .quantity { margin: 0 8px 0 0 !important; }
+.ruana-single-product .summary .quantity .qty { min-height: 48px; border: 1px solid #ddd; }
+.ruana-single-product .summary .single_add_to_cart_button {
+	min-height: 48px;
+	padding: 0 32px !important;
+	border-radius: 0 !important;
+	background: var(--ruana-ink) !important;
+	font-size: 10px !important;
+	font-weight: 500 !important;
+	letter-spacing: .2em;
+	text-transform: uppercase;
+}
+.ruana-single-product .summary .single_add_to_cart_button:hover,
+.ruana-single-product .summary .single_add_to_cart_button:focus { background: #333 !important; }
+.ruana-single-product .summary .product_meta { display: none; }
+
+.ruana-product-details { margin-top: 8px; border-top: 1px solid var(--ruana-line); }
+.ruana-product-details__item { border-bottom: 1px solid var(--ruana-line); }
+.ruana-product-details__heading { margin: 0 !important; font: inherit; }
+.ruana-product-details__heading button {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	min-height: 48px;
+	padding: 0;
+	border: 0;
+	background: transparent !important;
+	color: var(--ruana-ink) !important;
+	box-shadow: none !important;
+	font-size: 10px;
+	font-weight: 500;
+	letter-spacing: .18em;
+	text-align: left;
+	text-transform: uppercase;
+}
+.ruana-product-details__panel { padding: 0 0 18px; color: #777; font-size: 12px; line-height: 1.8; }
+.ruana-product-details__panel[hidden] { display: none; }
+.ruana-product-details__panel p:last-child { margin-bottom: 0; }
+.ruana-product-details__panel table { width: 100%; margin: 0; border: 0; }
+.ruana-product-details__panel th,
+.ruana-product-details__panel td { padding: 7px 0; border: 0; border-bottom: 1px solid #f3f1ee; font-size: 11px; text-align: left; }
+
+.ruana-product-trust {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	margin-top: 20px;
+	border-top: 1px solid var(--ruana-line);
+	border-bottom: 1px solid var(--ruana-line);
+}
+.ruana-product-trust__item { display: flex; min-width: 0; padding: 14px 6px; border-right: 1px solid var(--ruana-line); flex-direction: column; align-items: center; text-align: center; }
+.ruana-product-trust__item:last-child { border-right: 0; }
+.ruana-product-trust__item .dashicons { margin-bottom: 5px; color: #777; }
+.ruana-product-trust__item strong,
+.ruana-product-trust__item small { font-size: 8px; font-weight: 400; letter-spacing: .1em; line-height: 1.5; text-transform: uppercase; }
+.ruana-product-trust__item small { color: var(--ruana-muted); }
+
+.ruana-single-product div.product > .onsale { left: 105px; top: 32px; z-index: 8; border-radius: 0; background: var(--ruana-ink); font-size: 8px; letter-spacing: .14em; text-transform: uppercase; }
+
+.ruana-single-product div.product > .related,
+.ruana-single-product div.product > .upsells {
+	grid-column: 1 / -1;
+	width: 100%;
+	padding: 42px 28px;
+	border-top: 1px solid var(--ruana-line);
+}
+.ruana-single-product .related > h2,
+.ruana-single-product .upsells > h2 {
+	margin: 0 0 26px;
+	font-family: "Cormorant Garamond", Georgia, serif;
+	font-size: clamp(28px, 2.7vw, 38px);
+	font-weight: 400;
+}
+.ruana-single-product .related ul.products,
+.ruana-single-product .upsells ul.products { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 0 !important; }
+.ruana-single-product .related ul.products li.product,
+.ruana-single-product .upsells ul.products li.product { float: none !important; width: 100% !important; min-width: 0; margin: 0 !important; }
+.ruana-single-product .related li.product img,
+.ruana-single-product .upsells li.product img { width: 100%; aspect-ratio: 4 / 5; margin: 0 0 10px !important; object-fit: cover; object-position: top; }
+.ruana-single-product .related li.product .woocommerce-loop-product__title,
+.ruana-single-product .upsells li.product .woocommerce-loop-product__title { padding: 0 !important; color: var(--ruana-ink); font-size: 12px !important; font-weight: 400; text-decoration: none !important; }
+.ruana-single-product .related li.product a,
+.ruana-single-product .upsells li.product a { text-decoration: none !important; }
+.ruana-single-product .related li.product .button,
+.ruana-single-product .upsells li.product .button { display: none; }
+
+@media (max-width: 921px) {
+	.ruana-single-product div.product { grid-template-columns: 1fr; }
+	.ruana-single-product div.product > .woocommerce-product-gallery { position: relative; top: auto; padding: 20px; }
+	.ruana-single-product div.product > .summary { padding: 28px 20px; border-top: 1px solid var(--ruana-line); border-left: 0; }
+	.ruana-single-product .woocommerce-product-gallery__image a,
+	.ruana-single-product .woocommerce-product-gallery__image img { height: clamp(440px, 105vw, 720px) !important; }
+}
+
+@media (max-width: 600px) {
+	html,
+	body.ruana-single-product { max-width: 100%; overflow-x: clip; }
+	.ruana-single-product div.product > .woocommerce-product-gallery {
+		display: flex;
+		padding: 0 16px 20px;
+		gap: 8px;
+		flex-direction: column;
+	}
+	.ruana-single-product .woocommerce-product-gallery .flex-viewport,
+	.ruana-single-product .woocommerce-product-gallery__wrapper { order: 1; width: 100%; }
+	.ruana-single-product .woocommerce-product-gallery .flex-control-thumbs {
+		order: 2;
+		width: 100% !important;
+		max-width: 100%;
+		padding-top: 8px !important;
+		flex-direction: row;
+		overflow-x: auto;
+		overscroll-behavior-inline: contain;
+		scroll-snap-type: x proximity;
+		touch-action: pan-x pan-y;
+		scrollbar-width: none;
+	}
+	.ruana-single-product .woocommerce-product-gallery .flex-control-thumbs::-webkit-scrollbar { display: none; }
+	.ruana-single-product .woocommerce-product-gallery .flex-control-thumbs li { flex: 0 0 72px; width: 72px !important; height: 82px; scroll-snap-align: start; }
+	.ruana-single-product .woocommerce-product-gallery__image a,
+	.ruana-single-product .woocommerce-product-gallery__image img { height: min(118vw, 560px) !important; }
+	.ruana-single-product .woocommerce-product-gallery__trigger { top: 14px !important; right: 28px !important; }
+	.ruana-single-gallery-nav { position: absolute; top: min(58vw, 280px); right: 16px; left: 16px; width: auto; }
+	.ruana-single-product div.product > .onsale { top: 14px; left: 28px; }
+	.ruana-single-product .summary .product_title { font-size: 24px; }
+	.ruana-single-product .summary form.cart .quantity { width: 104px; }
+	.ruana-single-product .summary .single_add_to_cart_button { width: calc(100% - 112px); padding: 0 12px !important; }
+	.ruana-product-trust { grid-template-columns: repeat(2, 1fr); }
+	.ruana-product-trust__item:nth-child(2) { border-right: 0; }
+	.ruana-product-trust__item:nth-child(-n+2) { border-bottom: 1px solid var(--ruana-line); }
+	.ruana-single-product div.product > .related,
+	.ruana-single-product div.product > .upsells { padding: 34px 16px; overflow: hidden; }
+	.ruana-single-product .related ul.products,
+	.ruana-single-product .upsells ul.products {
+		display: flex !important;
+		gap: 14px;
+		width: 100%;
+		overflow-x: auto;
+		overflow-y: hidden;
+		overscroll-behavior-inline: contain;
+		scroll-snap-type: x mandatory;
+		touch-action: pan-x pan-y;
+		scrollbar-width: none;
+	}
+	.ruana-single-product .related ul.products::-webkit-scrollbar,
+	.ruana-single-product .upsells ul.products::-webkit-scrollbar { display: none; }
+	.ruana-single-product .related ul.products li.product,
+	.ruana-single-product .upsells ul.products li.product { flex: 0 0 82%; scroll-snap-align: start; }
+}
+
+
+/* Ajuste movil: elimina el vacio bajo la galeria y acerca la informacion. */
+@media (max-width: 600px) {
+	.ruana-single-product div.product > .woocommerce-product-gallery { padding-bottom: 0 !important; }
+	.ruana-single-product .woocommerce-product-gallery .flex-control-thumbs { display: none !important; }
+	.ruana-single-product .woocommerce-product-gallery__image a,
+	.ruana-single-product .woocommerce-product-gallery__image img { height: auto !important; aspect-ratio: 4 / 5; object-fit: cover; }
+	.ruana-single-product div.product > .summary { padding-top: 20px !important; }
+}
+
+/* Tipografia refinada del producto individual. */
+.ruana-single-product,
+.ruana-single-product .summary,
+.ruana-single-product .summary .product_title,
+.ruana-single-product .summary .price,
+.ruana-single-product .summary .price *,
+.ruana-single-product .ruana-product-details,
+.ruana-single-product .related,
+.ruana-single-product .upsells {
+    font-family: "Montserrat", Arial, sans-serif !important;
+}
+
+.ruana-single-product .summary .product_title {
+    color: #171717 !important;
+    font-weight: 500 !important;
+    letter-spacing: .01em;
+    line-height: 1.18;
+}
+
+.ruana-single-product .summary .price,
+.ruana-single-product .summary .price ins,
+.ruana-single-product .summary .price .amount {
+    color: #171717 !important;
+    font-weight: 500 !important;
+}
+
+.ruana-single-product .summary .price del,
+.ruana-single-product .summary .price del .amount {
+    color: #9a9690 !important;
+    font-weight: 300 !important;
+}
+
+.ruana-single-product .summary .woocommerce-breadcrumb {
+    color: #171717 !important;
+    font-family: "Montserrat", Arial, sans-serif !important;
+    font-weight: 600 !important;
+}
+
+.ruana-single-product .summary .woocommerce-breadcrumb a {
+    color: #8a857f !important;
+    font-weight: 400 !important;
+}
+
+.ruana-single-product .ruana-product-details__toggle {
+    color: #171717 !important;
+    font-family: "Montserrat", Arial, sans-serif !important;
+    font-weight: 500 !important;
+    letter-spacing: .14em;
+}
+
+.ruana-single-product .ruana-product-details__panel,
+.ruana-single-product .ruana-product-details__panel p,
+.ruana-single-product .ruana-product-details__panel td,
+.ruana-single-product .ruana-product-details__panel li {
+    color: #292725 !important;
+    font-family: "Montserrat", Arial, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    letter-spacing: .025em;
+    line-height: 1.8 !important;
+}
+
+.ruana-single-product .ruana-product-details__panel p,
+.ruana-single-product .ruana-product-details__panel tr {
+    margin-bottom: 10px;
+}
+
+.ruana-single-product .related > h2,
+.ruana-single-product .upsells > h2,
+.ruana-single-product .related .woocommerce-loop-product__title,
+.ruana-single-product .upsells .woocommerce-loop-product__title,
+.ruana-single-product .related .price,
+.ruana-single-product .upsells .price {
+    font-family: "Montserrat", Arial, sans-serif !important;
+}
+
+.ruana-single-product .related > h2,
+.ruana-single-product .upsells > h2 {
+    color: #171717 !important;
+    font-weight: 500 !important;
+    letter-spacing: .01em;
+}
+
+.ruana-single-product .related .woocommerce-loop-product__title,
+.ruana-single-product .upsells .woocommerce-loop-product__title {
+    color: #171717 !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.35;
+}
+
+.ruana-single-product .related .price,
+.ruana-single-product .upsells .price {
+    color: #171717 !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+}
+
+@media (max-width: 600px) {
+    .ruana-single-product .ruana-product-details__panel,
+    .ruana-single-product .ruana-product-details__panel p,
+    .ruana-single-product .ruana-product-details__panel td,
+    .ruana-single-product .ruana-product-details__panel li {
+        font-size: 13px !important;
+        line-height: 1.75 !important;
+    }
+}
+
+/* Refinamiento visual: precios y contenidos del producto. */
+.ruana-single-product .summary p.price,
+.ruana-single-product .summary p.price > .amount,
+.ruana-single-product .summary p.price ins,
+.ruana-single-product .summary p.price ins .amount {
+    color: #242321 !important;
+    font-family: "Montserrat", Arial, sans-serif !important;
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    letter-spacing: -.02em;
+    line-height: 1.25;
+}
+
+.ruana-single-product .summary p.price del,
+.ruana-single-product .summary p.price del .amount {
+    color: #aaa6a0 !important;
+    font-family: "Montserrat", Arial, sans-serif !important;
+    font-size: 17px !important;
+    font-weight: 300 !important;
+    letter-spacing: 0;
+    opacity: 1 !important;
+}
+
+.ruana-single-product .ruana-product-details__toggle {
+    color: #262523 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    letter-spacing: .06em;
+    line-height: 1.4;
+}
+
+.ruana-single-product .ruana-product-details__panel,
+.ruana-single-product .ruana-product-details__panel p,
+.ruana-single-product .ruana-product-details__panel td,
+.ruana-single-product .ruana-product-details__panel li {
+    color: #696661 !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    letter-spacing: .01em;
+    line-height: 1.75 !important;
+}
+
+.ruana-single-product .ruana-product-details__panel p + p {
+    margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+    .ruana-single-product .summary p.price,
+    .ruana-single-product .summary p.price > .amount,
+    .ruana-single-product .summary p.price ins,
+    .ruana-single-product .summary p.price ins .amount {
+        font-size: 21px !important;
+    }
+
+    .ruana-single-product .summary p.price del,
+    .ruana-single-product .summary p.price del .amount {
+        font-size: 15px !important;
+    }
+}

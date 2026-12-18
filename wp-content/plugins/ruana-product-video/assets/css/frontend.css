@@ -1,0 +1,137 @@
+.woocommerce-product-gallery .ruana-product-video-slide {
+	position: relative;
+	overflow: hidden;
+}
+
+.woocommerce-product-gallery .ruana-product-video-stage {
+	display: flex;
+	width: 100%;
+	min-height: 0;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+
+.woocommerce-product-gallery .ruana-product-video-frame {
+	position: relative;
+	flex: 0 0 auto;
+	max-width: 100%;
+	max-height: 100%;
+	overflow: hidden;
+	background: transparent;
+}
+
+.woocommerce-product-gallery .ruana-product-video-placeholder,
+.woocommerce-product-gallery .ruana-product-video-player,
+.woocommerce-product-gallery .ruana-product-video-player iframe {
+	position: absolute;
+	inset: 0;
+	display: block;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.woocommerce-product-gallery .ruana-product-video-placeholder {
+	z-index: 1;
+	background: transparent;
+	cursor: pointer;
+}
+
+.woocommerce-product-gallery .ruana-product-video-placeholder img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.woocommerce-product-gallery .ruana-product-video-player {
+	z-index: 2;
+	visibility: hidden;
+	overflow: hidden;
+}
+
+.woocommerce-product-gallery .ruana-product-video-playing .ruana-product-video-placeholder {
+	visibility: hidden;
+}
+
+.woocommerce-product-gallery .ruana-product-video-playing .ruana-product-video-player {
+	visibility: visible;
+}
+
+.woocommerce-product-gallery .ruana-product-video-play,
+.woocommerce-product-gallery .ruana-product-video-thumb-play {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 64px;
+	height: 44px;
+	transform: translate(-50%, -50%);
+	border-radius: 12px;
+	background: rgba(0, 0, 0, .78);
+	pointer-events: none;
+}
+
+.woocommerce-product-gallery .ruana-product-video-play::after,
+.woocommerce-product-gallery .ruana-product-video-thumb-play::after {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 52%;
+	transform: translate(-50%, -50%);
+	border-top: 9px solid transparent;
+	border-bottom: 9px solid transparent;
+	border-left: 15px solid #fff;
+}
+
+.woocommerce-product-gallery .ruana-product-video-thumb {
+	position: relative;
+}
+
+.woocommerce-product-gallery .ruana-product-video-thumb-play {
+	width: 30px;
+	height: 22px;
+	border-radius: 6px;
+}
+
+.woocommerce-product-gallery .ruana-product-video-thumb-play::after {
+	border-top-width: 5px;
+	border-bottom-width: 5px;
+	border-left-width: 8px;
+}
+
+.woocommerce-product-gallery .ruana-product-video-fallback {
+	position: absolute;
+	inset: 0;
+	z-index: 3;
+	display: none;
+	padding: 16px;
+	align-items: center;
+	justify-content: center;
+	background: rgba(255, 255, 255, .96);
+	font-size: 13px;
+	line-height: 1.4;
+	text-align: center;
+}
+
+.woocommerce-product-gallery .ruana-product-video-error .ruana-product-video-fallback {
+	display: flex;
+	gap: 4px;
+}
+
+.woocommerce-product-gallery .ruana-product-video-fallback a {
+	text-decoration: underline;
+}
+
+.woocommerce-product-gallery.ruana-product-video-active .woocommerce-product-gallery__trigger {
+	display: none;
+}
+
+@media (max-width: 768px) {
+	.woocommerce-product-gallery .ruana-product-video-play {
+		width: 54px;
+		height: 38px;
+	}
+}

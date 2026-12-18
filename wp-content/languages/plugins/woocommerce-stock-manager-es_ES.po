@@ -1,0 +1,298 @@
+# Translation of Plugins - Stock Manager for WooCommerce - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Stock Manager for WooCommerce - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-11-04 11:14:21+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Stock Manager for WooCommerce - Stable (latest release)\n"
+
+#: public/class-stock-manager.php:376
+#: sa-includes/class-sa-wsm-in-app-offer.php:122
+msgctxt "timezone date format"
+msgid "Y-m-d H:i:s"
+msgstr "d-m-Y H:i:s"
+
+#. translators: 1: Uploaded file name
+#: admin/views/import-export.php:184
+msgid "The file %1$s has been uploaded"
+msgstr "Se ha subido el archivo %1$s"
+
+#. translators: 1: P tag opening 2: Updated Product ID 3. Closing p tag
+#: admin/views/import-export.php:214
+msgid "%1$s Product with ID %2$s was updated. %3$s"
+msgstr "Se ha subido el producto %1$s con ID %2$s. %3$s"
+
+#: admin/views/log.php:29
+msgid "Product ID"
+msgstr "ID del producto"
+
+#. Plugin Name of the plugin
+#: woocommerce-stock-manager.php
+msgid "Stock Manager for WooCommerce"
+msgstr "Stock Manager for WooCommerce"
+
+#. Description of the plugin
+#: woocommerce-stock-manager.php
+msgid "Manage product's stock and price in your WooCommerce store. Export/Import inventory, track history, sort and more..."
+msgstr "Gestiona el inventario y el precio de los productos en tu tienda WooCommerce. Exporta/importa el inventario, sigue el historial, ordena y más..."
+
+#: woocommerce-stock-manager.php:72
+msgid "Stock Manager for WooCommerce needs following versions of WordPress and WooCommerce:"
+msgstr "Stock Manager for WooCommerce necesita las siguientes versiones de WordPress y WooCommerce:"
+
+#: woocommerce-stock-manager.php:85
+msgid "Please update WordPress and WooCommerce to the above versions before updating Stock Manager for WooCommerce."
+msgstr "Por favor, actualiza WordPress y WooCommerce a las versiones anteriores antes de actualizar Stock Manager for WooCommerce."
+
+#: admin/views/import-export.php:226
+msgid "Error: You have not uploaded a CSV file."
+msgstr "Error: No has subido un archivo CSV."
+
+#. translators: %1$s & %2$s: Opening & closing strong tag. %3$s: link to Stock
+#. Manager for WooCommerce on WordPress.org
+#: admin/class-stock-manager-admin.php:494
+msgid "If you are liking %1$sStock Manager for WooCommerce%2$s, please rate us %3$s. A huge thanks from StoreApps in advance!"
+msgstr "Si te está gustando %1$sStock Manager for WooCommerce%2$s, por favor, valóranos en %3$s. ¡Muchísimas gracias por adelantado de StoreApps!"
+
+#: admin/class-stock-manager-admin.php:218
+#: admin/class-stock-manager-admin.php:295
+#: admin/class-stock-manager-admin.php:296
+msgid "Stock Manager"
+msgstr "Gestor de existencias"
+
+#: sa-includes/class-sa-wsm-in-app-offer.php:219
+msgid "Hide this"
+msgstr "Ocultar esto"
+
+#: admin/views/import-export.php:130
+msgid "123"
+msgstr "123"
+
+#: admin/views/import-export.php:131
+msgid "abc111"
+msgstr "abc111"
+
+#: admin/views/import-export.php:142
+msgid "product id, required. Neccessary for import and export."
+msgstr "ID de producto, obligatorio. Necesario para importar y exportar."
+
+#: admin/views/import-export.php:143
+msgid "product unique identificator."
+msgstr "identificador único del producto."
+
+#. Plugin URI of the plugin
+#: woocommerce-stock-manager.php
+msgid "https://www.storeapps.org/woocommerce-plugins/"
+msgstr "https://www.storeapps.org/woocommerce-plugins/"
+
+#: admin/class-stock-manager-admin.php:343
+#: admin/class-stock-manager-admin.php:344
+msgid "StoreApps Plugins"
+msgstr "Plugins de StoreApps"
+
+#: admin/views/log-history.php:69
+msgid "No result"
+msgstr "Ningún resultado"
+
+#: admin/views/log-history.php:48
+msgid "Date"
+msgstr "Fecha"
+
+#: admin/views/import-export.php:240
+msgid "Export"
+msgstr "Exportar"
+
+#: admin/views/import-export.php:161
+msgid "Upload"
+msgstr "Subir"
+
+#: admin/views/import-export.php:137
+msgid "simple"
+msgstr "simple"
+
+#: admin/views/import-export.php:136
+msgid "10"
+msgstr "10"
+
+#: admin/views/import-export.php:134
+msgid "instock"
+msgstr "instock"
+
+#: admin/views/import-export.php:132
+msgid "T-shirt"
+msgstr "Camiseta"
+
+#: admin/views/import-export.php:110
+msgid "Import"
+msgstr "Importar"
+
+#: admin/views/import-export.php:116
+msgid "File format"
+msgstr "Formato del archivo"
+
+#: admin/views/log.php:61 admin/views/log.php:95
+msgid "History"
+msgstr "Historial"
+
+#: admin/views/import-export.php:113
+msgid "You can upload csv file, with your stock data. "
+msgstr "Puedes subir un archivo CSV con tus datos de inventario. "
+
+#: admin/views/import-export.php:114
+msgid "CSV file must be in this format, or you can export file with exist data and edit them. "
+msgstr "El archivo CSV debe estar en este formato o puedes exportar el archivo con los datos existentes y editarlos."
+
+#: admin/views/import-export.php:115
+msgid "If you have a lot of products and export/import not working, increase memory limit.. "
+msgstr "Si tienes muchos productos y la exportación/importación no funciona, aumenta el límite de memoria..."
+
+#: admin/views/import-export.php:121
+#: admin/assets/src/components/Products.js:115
+#: admin/assets/src/components/ScreenOptions.js:48
+msgid "Product name"
+msgstr "Nombre del producto"
+
+#: admin/views/import-export.php:133 admin/views/import-export.php:135
+msgid "yes"
+msgstr "yes"
+
+#: admin/views/import-export.php:144 admin/views/import-export.php:146
+msgid "values: \"yes\", \"notify\", \"no\". If is empty \"no\" will be save."
+msgstr "valores: «yes», «notify», «no». Si está vacío, se guardará como «no»."
+
+#: admin/views/import-export.php:145
+msgid "values: \"instock\", \"outofstock\". If is empty \"outofstock\" will be save."
+msgstr "valores: «instock», «outofstock». Si está vacío, se guardará como «outofstock»."
+
+#: admin/views/import-export.php:147
+msgid "quantity value. If is empty, 0 will be save."
+msgstr "valor de cantidad. Si está vacío, se guardará como «0»."
+
+#: admin/views/import-export.php:152
+msgid "Upload csv file"
+msgstr "Subir un archivo CSV"
+
+#: admin/views/import-export.php:223
+msgid "Sorry, there was an error uploading your file."
+msgstr "Lo siento, ha habido un error al subir tu archivo."
+
+#: admin/views/import-export.php:243
+msgid "You can download csv file, with your stock data. "
+msgstr "Puedes descargar un archivo CSV con tus datos de inventario. "
+
+#: admin/views/import-export.php:244
+msgid "Create export file"
+msgstr "Crear un archivo de exportación"
+
+#. Author URI of the plugin
+#: woocommerce-stock-manager.php
+msgid "https://www.storeapps.org/"
+msgstr "https://www.storeapps.org/"
+
+#. Author of the plugin
+#: woocommerce-stock-manager.php
+msgid "StoreApps"
+msgstr "StoreApps"
+
+#: admin/class-stock-manager-admin.php:157
+msgid "No shipping class"
+msgstr "Ninguna clase de envío"
+
+#: admin/views/import-export.php:127 admin/views/log.php:33
+msgid "Parent ID"
+msgstr "ID padre"
+
+#: admin/views/import-export.php:126 admin/views/log.php:32
+#: admin/assets/src/components/Products.js:97
+msgid "Product type"
+msgstr "Tipo de producto"
+
+#: admin/views/log.php:31
+msgid "Name"
+msgstr "Nombre"
+
+#: admin/views/import-export.php:119 admin/views/import-export.php:142
+#: admin/assets/src/components/Products.js:93
+msgid "ID"
+msgstr "ID"
+
+#: admin/views/import-export.php:120 admin/views/import-export.php:143
+#: admin/views/log.php:30 admin/assets/src/components/ProductFilter.js:65
+#: admin/assets/src/components/Products.js:99
+#: admin/assets/src/components/ScreenOptions.js:38
+msgid "SKU"
+msgstr "SKU"
+
+#: admin/class-stock-manager-admin.php:327
+#: admin/class-stock-manager-admin.php:328
+msgid "Stock log"
+msgstr "Registro del inventario"
+
+#: admin/class-stock-manager-admin.php:319
+#: admin/class-stock-manager-admin.php:320
+msgid "Import/Export"
+msgstr "Importar/Exportar"
+
+#: admin/class-stock-manager-admin.php:181
+msgid "Yes"
+msgstr "Sí"
+
+#: admin/class-stock-manager-admin.php:180
+msgid "Notify"
+msgstr "Avisar"
+
+#: admin/class-stock-manager-admin.php:179
+msgid "No"
+msgstr "No"
+
+#: admin/class-stock-manager-admin.php:176
+msgctxt "Tax status"
+msgid "None"
+msgstr "Ninguno"
+
+#: admin/class-stock-manager-admin.php:174
+msgid "Taxable"
+msgstr "Imponible"
+
+#: woocommerce-stock-manager.php:266
+msgid "All done! Close."
+msgstr "¡Todo listo! Cerrar."
+
+#: woocommerce-stock-manager.php:72
+msgid "Alert!"
+msgstr "¡Alerta!"
+
+#: admin/class-stock-manager-admin.php:175
+msgid "Shipping only"
+msgstr "Solo envío"
+
+#: admin/views/import-export.php:122 admin/views/import-export.php:144
+#: admin/assets/src/components/Products.js:139
+#: admin/assets/src/components/ScreenOptions.js:68
+msgid "Manage stock"
+msgstr "Gestionar el inventario"
+
+#: admin/views/import-export.php:123 admin/views/import-export.php:145
+#: admin/assets/src/components/ProductFilter.js:113
+#: admin/assets/src/components/Products.js:142
+#: admin/assets/src/components/ScreenOptions.js:73
+msgid "Stock status"
+msgstr "Estado del inventario"
+
+#: admin/views/import-export.php:124 admin/views/import-export.php:146
+#: admin/assets/src/components/Products.js:145
+#: admin/assets/src/components/ScreenOptions.js:78
+msgid "Backorders"
+msgstr "Reservas"
+
+#: admin/views/import-export.php:125 admin/views/import-export.php:147
+#: admin/views/log-history.php:49 admin/views/log.php:34
+#: admin/assets/src/components/Products.js:148
+#: admin/assets/src/components/ScreenOptions.js:83
+msgid "Stock"
+msgstr "Inventario"

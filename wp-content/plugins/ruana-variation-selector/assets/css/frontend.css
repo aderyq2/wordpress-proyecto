@@ -1,0 +1,116 @@
+.woocommerce div.product form.cart .variations .ruana-vs-options {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 2px 0 8px;
+}
+
+.woocommerce div.product form.cart .variations .ruana-vs-option {
+	display: inline-flex;
+	min-height: 42px;
+	padding: 8px 13px;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	border: 1px solid #d7d4cf;
+	border-radius: 4px;
+	background: #fff;
+	color: #1b1b1b;
+	font: inherit;
+	font-size: 14px;
+	line-height: 1.2;
+	cursor: pointer;
+	transition: border-color .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+
+.woocommerce div.product form.cart .variations .ruana-vs-option:hover:not(:disabled),
+.woocommerce div.product form.cart .variations .ruana-vs-option:focus-visible {
+	border-color: #32302d;
+	box-shadow: 0 0 0 2px rgba(40, 38, 35, .12);
+	outline: 0;
+}
+
+.woocommerce div.product form.cart .variations .ruana-vs-option.is-selected {
+	border-color: #161616;
+	background: #f4f1ec;
+	box-shadow: inset 0 0 0 1px #161616;
+}
+
+.woocommerce div.product form.cart .variations .ruana-vs-option:disabled,
+.woocommerce div.product form.cart .variations .ruana-vs-option.is-unavailable {
+	opacity: .38;
+	cursor: not-allowed;
+	text-decoration: line-through;
+}
+
+.woocommerce div.product form.cart .variations .ruana-vs-options--size .ruana-vs-option {
+	min-width: 48px;
+	padding-inline: 14px;
+}
+
+.woocommerce div.product form.cart .variations .ruana-vs-color {
+	width: 16px;
+	height: 16px;
+	flex: 0 0 16px;
+	border: 1px solid rgba(0, 0, 0, .22);
+	border-radius: 2px;
+	background: var(--ruana-vs-color);
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .28);
+}
+
+.woocommerce div.product form.cart .variations .ruana-vs-color--unknown {
+	background: linear-gradient(135deg, #f3f1ed 0 45%, #b8b4ad 46% 54%, #f3f1ed 55% 100%);
+}
+
+.woocommerce div.product form.cart .variations select.ruana-vs-modern-select {
+	width: 100%;
+	max-width: 360px;
+	min-height: 44px;
+	padding: 8px 38px 8px 12px;
+	border: 1px solid #d7d4cf;
+	border-radius: 4px;
+	background-color: #fff;
+	color: #1b1b1b;
+	font: inherit;
+}
+
+.woocommerce div.product form.cart .variations select.ruana-vs-modern-select:focus {
+	border-color: #32302d;
+	box-shadow: 0 0 0 2px rgba(40, 38, 35, .12);
+	outline: 0;
+}
+
+.woocommerce div.product form.cart .variations select.ruana-vs-native-hidden {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	margin: -1px !important;
+	padding: 0 !important;
+	overflow: hidden !important;
+	clip: rect(0, 0, 0, 0) !important;
+	clip-path: inset(50%) !important;
+	white-space: nowrap !important;
+	border: 0 !important;
+}
+
+.woocommerce div.product form.cart .variations .ruana-vs-single-size {
+	margin: 4px 0 10px;
+	color: #44413d;
+	font-size: 14px;
+	line-height: 1.45;
+}
+
+.woocommerce div.product form.cart .variations .ruana-vs-external-hidden {
+	display: none !important;
+}
+
+@media (max-width: 600px) {
+	.woocommerce div.product form.cart .variations .ruana-vs-options {
+		gap: 7px;
+	}
+
+	.woocommerce div.product form.cart .variations .ruana-vs-option {
+		min-height: 40px;
+		padding: 8px 11px;
+	}
+}

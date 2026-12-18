@@ -1,0 +1,65 @@
+.ruana-featured-products,.ruana-featured-products *{box-sizing:border-box}
+.ruana-featured-products{display:flow-root;width:100%;margin:0;padding:0;font-family:Montserrat,Arial,sans-serif;clear:both}
+.ruana-featured-products__container{display:block;width:100%;min-width:0}
+.ruana-featured-products__grid{display:grid;width:100%;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:16px;aspect-ratio:1.56/1}
+.ruana-featured-card{position:relative;min-width:0;min-height:0;margin:0;overflow:hidden;background:#eeeae5}
+.ruana-featured-card.is-main{grid-column:span 2;grid-row:span 2}
+.ruana-featured-card__link{position:absolute;inset:0;display:block;overflow:hidden;color:#fff;text-decoration:none}
+.ruana-featured-card__image{display:block;width:100%!important;max-width:none!important;height:100%!important;object-fit:cover;object-position:center;transition:transform 360ms ease}
+.ruana-featured-card__shade{position:absolute;inset:0;box-shadow:inset 0 -210px 145px -125px rgba(0,0,0,.72);pointer-events:none}
+.ruana-featured-card__content{position:absolute;right:18px;bottom:18px;left:18px;z-index:1;display:flex;align-items:flex-start;flex-direction:column}
+.ruana-featured-card.is-main .ruana-featured-card__content{right:20px;bottom:38px;left:20px}
+.ruana-featured-card__badge{display:inline-flex;align-items:center;min-height:18px;margin-bottom:9px;padding:4px 10px 3px;background:#151515;color:#fff;font-size:8px;font-weight:500;letter-spacing:.19em;line-height:1;text-transform:uppercase}
+.ruana-featured-card__title {
+    display: block;
+    max-width: 100%;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 15px !important;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.1;
+    text-wrap: balance;
+}
+.ruana-featured-card.is-main .ruana-featured-card__title{font-size:clamp(28px,2.5vw,38px)}
+.ruana-featured-card__price {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-top: 8px;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.2;
+}
+
+.ruana-featured-card__price ins {
+    color: inherit;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+}
+
+.ruana-featured-card__price del {
+    color: rgba(255, 255, 255, 0.62);
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    margin-right: 4px;
+}
+.ruana-featured-card__link:hover .ruana-featured-card__image, 
+.ruana-featured-card__link:focus-visible .ruana-featured-card__image {
+    transform: scale(1.018);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.ruana-featured-card__link:hover .ruana-featured-card__image,.ruana-featured-card__link:focus-visible .ruana-featured-card__image{transform:scale(1.018),box-shadow: 0 10px 20px rgba(0,0,0,0.2);}
+.ruana-featured-card__link:focus-visible{outline:2px solid #fff;outline-offset:-5px}
+.ruana-featured-empty{margin:0;padding:18px;border:1px dashed #b9b3ac;color:#665f58;font:400 12px/1.5 Montserrat,Arial,sans-serif}
+.elementor-widget-shortcode:has(.ruana-featured-products),.elementor-widget-shortcode:has(.ruana-featured-products)>.elementor-widget-container,.elementor-widget-shortcode:has(.ruana-featured-products) .elementor-shortcode{display:contents!important}
+@media(max-width:1024px){.ruana-featured-products__grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;aspect-ratio:auto}.ruana-featured-card{aspect-ratio:4/5}.ruana-featured-card.is-main{grid-column:span 2;grid-row:auto;aspect-ratio:8/5}}
+@media(max-width:767px){.ruana-featured-products__grid{grid-template-columns:minmax(0,1fr);gap:12px}.ruana-featured-card,.ruana-featured-card.is-main{grid-column:auto;aspect-ratio:4/5}.ruana-featured-card__content,.ruana-featured-card.is-main .ruana-featured-card__content{right:16px;bottom:22px;left:16px}.ruana-featured-card__title,.ruana-featured-card.is-main .ruana-featured-card__title{font-size:clamp(25px,8vw,34px)}.ruana-featured-card__badge{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.ruana-featured-card__image{transition:none}}
+
+.elementor-element-3c7b756 .elementor-heading-title{font-family:"Montserrat",Arial,sans-serif!important;font-size:24px!important;font-weight:400!important;line-height:1.3!important;letter-spacing:.6px!important}.ruana-featured-card__cta{display:inline-flex;align-items:center;justify-content:center;max-height:0;margin-top:0;padding:0 14px;overflow:hidden;border:1px solid #fff;color:#fff;font-family:"Montserrat",Arial,sans-serif;font-size:9px;font-weight:500;letter-spacing:1.2px;line-height:34px;text-transform:uppercase;opacity:0;transform:translateY(5px);transition:max-height .22s ease,margin-top .22s ease,opacity .22s ease,transform .22s ease}.ruana-featured-card:hover .ruana-featured-card__cta,.ruana-featured-card:focus-within .ruana-featured-card__cta{max-height:36px;margin-top:9px;opacity:1;transform:translateY(0)}@media(max-width:767px){.ruana-featured-card__cta{max-height:36px;margin-top:9px;opacity:1;transform:none}}

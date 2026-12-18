@@ -1,0 +1,23 @@
+RUANA CATALOGO MODULAR 1.0.0
+
+Esta carpeta conserva los mismos shortcodes utilizados en Elementor.
+
+IMPORTANTE:
+- Subir y extraer dentro de la carpeta existente wp-content/plugins/ruana-catalogo.
+- Elegir sobrescribir archivos coincidentes.
+- No eliminar primero la carpeta existente: catalogo.css, catalogo.js y home-destacados.css deben conservarse.
+
+Nuevo shortcode:
+[ruana_latest_products]
+
+Estructura:
+- ruana-catalogo-dinamico.php: cargador principal.
+- modules/catalog-core.php: recursos generales, introduccion y progreso.
+- modules/catalog-filters.php: filtros y consulta del catalogo.
+- modules/product-gallery.php: galeria de tarjetas.
+- modules/subcategory-tabs.php: navegacion de subcategorias.
+- modules/product-variations.php: color y talla de tarjetas.
+- modules/featured-products.php: productos destacados.
+- modules/latest-products.php: productos recientes.
+- assets/home-novedades.css: presentacion responsive del modulo nuevo.
+- assets/home-novedades.js: filtros locales del modulo nuevo.
